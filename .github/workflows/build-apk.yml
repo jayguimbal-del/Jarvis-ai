@@ -30,7 +30,7 @@ jobs:
       - name: Extract JARVIS project
         run: |
           mkdir source
-          unzip -q JARVIS-CloudBuild-Project.zip -d source
+          unzip -q JARVIS-CloudBuild-FIXED.zip -d source
 
       - name: Build Android APK
         working-directory: source
